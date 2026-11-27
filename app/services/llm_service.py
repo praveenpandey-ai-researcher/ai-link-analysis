@@ -302,11 +302,14 @@ class LLMService:
     def configured_providers(self) -> list[str]:
         return [f"{provider.name}:{provider.model}" for provider in self._providers]
 
-    async def analyse(self, url: str, content: str) -> AnalysisResult:
+    def ensure_available(self) -> None:
         if not self._providers:
             raise LLMUnavailableError(
                 "No LLM provider is configured. Set GEMINI_API_KEY or OPENAI_API_KEY."
             )
+
+    async def analyse(self, url: str, content: str) -> AnalysisResult:
+        self.ensure_available()
         usage = LLMUsage()
         prompt = ANALYSIS_PROMPT.format(url=url, content=content)
         for provider in self._providers:
