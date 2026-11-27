@@ -1,5 +1,37 @@
 from typing import Any
 
+from app.config import Settings
+from app.services.llm_service import Completion, LLMProvider, Message
+
+
+def test_settings(**overrides: Any) -> Settings:
+    """Settings that ignore the developer's local .env file."""
+    return Settings(_env_file=None, **overrides)  # type: ignore[call-arg]
+
+
+test_settings.__test__ = False  # type: ignore[attr-defined]
+
+
+class ScriptedProvider(LLMProvider):
+    """Returns (or raises) the scripted replies in order."""
+
+    name = "scripted"
+
+    def __init__(self, replies: list[str | Exception], label: str = "scripted") -> None:
+        super().__init__(model=f"{label}-model", api_key="test", settings=test_settings())
+        self.name = label  # type: ignore[misc]
+        self.replies = list(replies)
+        self.calls: list[list[Message]] = []
+
+    async def complete(
+        self, system: str, messages: list[Message], schema: dict[str, Any], schema_name: str
+    ) -> Completion:
+        self.calls.append(list(messages))
+        reply = self.replies.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        return Completion(text=reply, tokens_in=1000, tokens_out=500)
+
 
 def sample_analysis(brand: str = "Acme Plumbing") -> dict[str, Any]:
     """A valid LLMAnalysis payload that tests can tweak."""

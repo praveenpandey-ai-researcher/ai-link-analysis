@@ -5,43 +5,14 @@ import pytest
 
 from app.config import Settings
 from app.exceptions import LLMUnavailableError
-from app.services.llm_service import (
-    ANALYSIS_SCHEMA,
-    Completion,
-    LLMProvider,
-    LLMService,
-    Message,
-    ProviderError,
-    parse_analysis,
-)
-from tests.factories import sample_analysis
+from app.services.llm_service import ANALYSIS_SCHEMA, LLMService, ProviderError, parse_analysis
+from tests.factories import ScriptedProvider, sample_analysis, test_settings
 
 VALID = json.dumps(sample_analysis())
 
 
 def settings(**overrides: Any) -> Settings:
-    return Settings(_env_file=None, llm_max_retries=2, **overrides)  # type: ignore[call-arg]
-
-
-class ScriptedProvider(LLMProvider):
-    """Returns (or raises) the scripted replies in order."""
-
-    name = "scripted"
-
-    def __init__(self, replies: list[str | Exception], label: str = "scripted") -> None:
-        super().__init__(model=f"{label}-model", api_key="test", settings=settings())
-        self.name = label  # type: ignore[misc]
-        self.replies = list(replies)
-        self.calls: list[list[Message]] = []
-
-    async def complete(
-        self, system: str, messages: list[Message], schema: dict[str, Any], schema_name: str
-    ) -> Completion:
-        self.calls.append(list(messages))
-        reply = self.replies.pop(0)
-        if isinstance(reply, Exception):
-            raise reply
-        return Completion(text=reply, tokens_in=1000, tokens_out=500)
+    return test_settings(llm_max_retries=2, **overrides)
 
 
 @pytest.fixture(autouse=True)
