@@ -94,7 +94,7 @@ async def run_one(
     try:
         result = await service.analyse(site.url, content)
     except AppError as exc:
-        record.update(valid=False, error=exc.message)
+        record.update(valid=False, error="; ".join(exc.details) or exc.message)
         return record
     usage = result.usage
     record.update(

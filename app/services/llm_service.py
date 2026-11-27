@@ -325,9 +325,11 @@ class LLMService:
             usage.provider, usage.model = provider.name, provider.model
             return AnalysisResult(analysis=analysis, usage=usage)
 
-        raise LLMUnavailableError(
+        error = LLMUnavailableError(
             "The analysis service could not produce a valid result. Please try again shortly."
         )
+        error.details = usage.failures  # for logs and benchmarks; never sent to clients
+        raise error
 
     async def _analyse_with(self, provider: LLMProvider, prompt: str, usage: LLMUsage) -> LLMAnalysis:
         messages = [Message("user", prompt)]
