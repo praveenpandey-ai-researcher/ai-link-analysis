@@ -1,0 +1,97 @@
+# Requests against the live deployment (https://ai-link-analysis-n0v8.onrender.com)
+# Recorded 2026-11-27 17:37 UTC
+
+$ curl -s https://ai-link-analysis-n0v8.onrender.com/health
+{"status":"ok","llm_providers":["gemini:gemini-3.5-flash-lite"]}
+
+$ curl -s -X POST https://ai-link-analysis-n0v8.onrender.com/link-analysis -H 'Content-Type: application/json' -d '{"url": "https://www.tartinebakery.com"}'
+{
+  "success": true,
+  "website": "https://www.tartinebakery.com/",
+  "brand": {
+    "name": "Tartine Bakery",
+    "category": "Artisan Bakery",
+    "summary": "Tartine Bakery is a celebrated artisan bakery known for its iconic country bread, pastries, and cakes. Founded in San Francisco, it has expanded its presence to multiple locations across the Bay Area, Los Angeles, and international markets like Korea, while also offering nationwide shipping."
+  },
+  "analysis": "(five sections omitted from this log; full examples are in docs/sample_response*.json)",
+  "meta": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "tokens_in": 1706,
+    "tokens_out": 2722,
+    "latency_ms": 7497,
+    "llm_calls": 1,
+    "cached": false,
+    "pages_analysed": [
+      "https://tartinebakery.com/",
+      "https://tartinebakery.com/about"
+    ],
+    "content_chars": 4055
+  }
+}
+[HTTP 200, 8.894897s]
+
+
+$ curl -s -X POST https://ai-link-analysis-n0v8.onrender.com/link-analysis -H 'Content-Type: application/json' -d '{"url": "http://169.254.169.254/latest/meta-data"}'
+{
+  "success": false,
+  "error": {
+    "code": "blocked_address",
+    "message": "The URL points to a private or restricted network address."
+  },
+  "request_id": "bae43988b9204a939bd2cb20bd10a46a"
+}
+[HTTP 400, 0.318609s]
+
+
+$ curl -s -X POST https://ai-link-analysis-n0v8.onrender.com/link-analysis -H 'Content-Type: application/json' -d '{"url": "http://127.1/admin"}'
+{
+  "success": false,
+  "error": {
+    "code": "invalid_url",
+    "message": "Non-standard IP address notation is not allowed."
+  },
+  "request_id": "5c69ff1780c141ba826515788e5bd457"
+}
+[HTTP 422, 0.322065s]
+
+
+$ curl -s -X POST https://ai-link-analysis-n0v8.onrender.com/link-analysis -H 'Content-Type: application/json' -d '{"url": "ftp://example.com"}'
+{
+  "success": false,
+  "error": {
+    "code": "invalid_url",
+    "message": "Only http and https URLs are supported."
+  },
+  "request_id": "2338dc07ef114b6f98002932c2040b15"
+}
+[HTTP 422, 0.303694s]
+
+
+$ curl -s -X POST https://ai-link-analysis-n0v8.onrender.com/link-analysis -H 'Content-Type: application/json' -d '{"url": "https://www.bluebottlecoffee.com"}'
+{
+  "success": true,
+  "website": "https://www.bluebottlecoffee.com/",
+  "brand": {
+    "name": "Blue Bottle Coffee",
+    "category": "Specialty Coffee Roaster and Retailer",
+    "summary": "Blue Bottle Coffee is a specialty coffee roaster offering fresh whole bean coffee, single-origin selections, craft instant coffee, matcha, and curated drinkware through its online store and physical cafes in major cities. The company focuses on sustainable sourcing, freshness, and elevating the everyday coffee ritual."
+  },
+  "analysis": "(five sections omitted from this log; full examples are in docs/sample_response*.json)",
+  "meta": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "tokens_in": 2430,
+    "tokens_out": 2907,
+    "latency_ms": 8417,
+    "llm_calls": 1,
+    "cached": false,
+    "pages_analysed": [
+      "https://bluebottlecoffee.com/us/eng"
+    ],
+    "content_chars": 7185
+  }
+}
+[HTTP 200, 9.676047s]
+
+
