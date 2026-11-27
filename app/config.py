@@ -35,7 +35,7 @@ class Settings(BaseSettings):
     fetch_extra_pages: int = Field(3, ge=0, le=3)
     fetch_user_agent: str = (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/140.0 Safari/537.36 LinkAnalysisBot/1.0"
+        "(KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
     )
     content_char_budget: int = Field(16_000, ge=2_000)
     allow_nonstandard_ports: bool = False
