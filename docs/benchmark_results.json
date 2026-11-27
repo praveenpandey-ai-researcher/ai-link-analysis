@@ -1,0 +1,1670 @@
+{
+  "run_at": "2026-11-27T16:55:39+00:00",
+  "notes": [
+    "gemini-3.8-flash failed every run: HTTP 503 'model is currently experiencing high demand' from Google, then HTTP 429 once the free tier's 20 requests/day for that model were used up by retries. These are provider availability results, not output-quality results.",
+    "OpenAI models were not run: no OPENAI_API_KEY was available."
+  ],
+  "prices_usd_per_million": {
+    "gemini-3.5-flash-lite": [
+      0.3,
+      2.5
+    ],
+    "gemini-3.8-flash": [
+      0.75,
+      3.75
+    ]
+  },
+  "settings": {
+    "content_char_budget": 16000,
+    "reasoning_effort": "low",
+    "temperature": 0.2
+  },
+  "summary": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "runs": 5,
+      "valid": 5,
+      "first_try_valid": 5,
+      "median_latency_ms": 7317,
+      "max_latency_ms": 7674,
+      "avg_tokens_in": 2481,
+      "avg_tokens_out": 2732,
+      "avg_cost_usd": 0.00758
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "runs": 5,
+      "valid": 0,
+      "first_try_valid": 0
+    }
+  ],
+  "runs": [
+    {
+      "site": "https://www.python.org/",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "valid": true,
+      "latency_ms": 7317,
+      "llm_calls": 1,
+      "repaired": false,
+      "tokens_in": 1892,
+      "tokens_out": 2633,
+      "cost_usd": 0.00715,
+      "grounding": {
+        "brand_name_on_site": true,
+        "services_claimed_from_site": 5,
+        "claimed_services_found_in_text": 5,
+        "competitors": 3,
+        "title_length": 55,
+        "meta_description_length": 147
+      },
+      "brand": "Python.org",
+      "output": {
+        "brand": {
+          "name": "Python.org",
+          "category": "Programming Language Community and Resource",
+          "summary": "Python.org is the official home of the Python programming language, providing downloads, comprehensive documentation, community resources, and support through the Python Software Foundation."
+        },
+        "competitor_analysis": {
+          "brand_overview": "Python.org serves as the central hub for the Python programming language ecosystem, offering open-source software, learning resources, documentation, and community governance via the Python Software Foundation.",
+          "main_category": "Programming Languages and Software Development Platforms",
+          "main_products_services": [
+            "Python Software Downloads",
+            "Documentation and Standard Library Guides",
+            "Community Job Board",
+            "Python Package Index (PyPI) Access",
+            "Python Software Foundation Membership and Grants"
+          ],
+          "competitors": [
+            {
+              "name": "Node.js",
+              "website": "https://nodejs.org/",
+              "main_service": "JavaScript runtime environment and developer resource hub",
+              "target_market": "Web developers and software engineers",
+              "strengths": [
+                "Extremely popular for full-stack JavaScript development",
+                "High performance asynchronous I/O",
+                "Vibrant npm package ecosystem"
+              ],
+              "weaknesses": [
+                "Less dominant in data science, machine learning, and academic research compared to Python"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Java",
+              "website": "https://www.java.com/",
+              "main_service": "Programming language and computing platform",
+              "target_market": "Enterprise software developers and large corporations",
+              "strengths": [
+                "Widespread adoption in enterprise backend systems",
+                "Strong backward compatibility and robust security",
+                "Platform independence via JVM"
+              ],
+              "weaknesses": [
+                "More verbose syntax and steeper learning curve for beginners compared to Python"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Rust",
+              "website": "https://www.rust-lang.org/",
+              "main_service": "Systems programming language focused on safety and performance",
+              "target_market": "Systems programmers and performance-critical application developers",
+              "strengths": [
+                "Memory safety without a garbage collector",
+                "Blazing fast execution speed"
+              ],
+              "weaknesses": [
+                "Steep learning curve due to strict compiler rules; smaller ecosystem for rapid scripting and AI than Python"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            }
+          ],
+          "comparison_table": [
+            {
+              "attribute": "Brand Name",
+              "your_brand": "Python.org",
+              "competitor": "Node.js"
+            },
+            {
+              "attribute": "Main Service",
+              "your_brand": "Programming language resources and documentation",
+              "competitor": "JavaScript runtime and package management"
+            },
+            {
+              "attribute": "Target Market",
+              "your_brand": "Beginners, developers, data scientists, and enterprises",
+              "competitor": "Web and full-stack software developers"
+            },
+            {
+              "attribute": "Key Strength",
+              "your_brand": "De facto standard for AI, machine learning, and readability",
+              "competitor": "Unified JavaScript ecosystem across client and server"
+            },
+            {
+              "attribute": "Opportunity",
+              "your_brand": "Enhance interactive in-browser tutorials for absolute beginners",
+              "competitor": "Expand further into machine learning tooling"
+            }
+          ],
+          "strengths": [
+            "Official repository and definitive source for Python releases",
+            "Extensive documentation and beginner guides",
+            "Strong backing by the Python Software Foundation and global community",
+            "De facto language choice for artificial intelligence and machine learning"
+          ],
+          "opportunities": [
+            "Expand interactive code execution directly on landing pages to boost engagement",
+            "Provide more structured pathways for enterprise adopters transitioning from legacy languages",
+            "Improve mobile responsiveness for documentation readability"
+          ]
+        },
+        "target_search_queries": [
+          {
+            "query": "download python latest version",
+            "platforms": [
+              "Google"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Drives core downloads of the software language installer",
+            "target_audience": "Developers and students setting up their environment"
+          },
+          {
+            "query": "python beginner programming guide",
+            "platforms": [
+              "Google",
+              "LinkedIn"
+            ],
+            "intent": "Inspiration",
+            "business_relevance": "Attracts new learners and builds the user community",
+            "target_audience": "First-time programmers and career switchers"
+          },
+          {
+            "query": "python job board openings",
+            "platforms": [
+              "LinkedIn",
+              "X"
+            ],
+            "intent": "B2B Search",
+            "business_relevance": "Connects hiring companies with Python engineering talent",
+            "target_audience": "Job seekers and technical recruiters"
+          },
+          {
+            "query": "python vs nodejs for backend development",
+            "platforms": [
+              "Google",
+              "X"
+            ],
+            "intent": "Comparison",
+            "business_relevance": "Informs technical decision-makers evaluating technology stacks",
+            "target_audience": "Software architects and CTOs"
+          },
+          {
+            "query": "python machine learning libraries tutorial",
+            "platforms": [
+              "Facebook",
+              "Instagram"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Promotes Python utility in high-growth tech sectors like AI",
+            "target_audience": "Data scientists and AI enthusiasts"
+          }
+        ],
+        "seo_improvements": {
+          "primary_keyword": "Python programming language",
+          "secondary_keywords": [
+            "Python download",
+            "Python documentation",
+            "learn Python",
+            "Python Software Foundation"
+          ],
+          "long_tail_keywords": [
+            "how to download Python for beginners",
+            "official Python programming language documentation",
+            "Python job board for developers"
+          ],
+          "business_keywords": [
+            "open source software",
+            "Python packages",
+            "PSF grants"
+          ],
+          "recommended_title": "Welcome to Python.org | The Python Programming Language",
+          "title_structure": "Primary Brand | Benefit / Tagline",
+          "meta_description": "The official home of the Python Programming Language. Download Python, access documentation, find jobs, and join the vibrant open-source community.",
+          "supporting_content": [
+            {
+              "type": "service_page",
+              "title": "Beginner's Guide to Python",
+              "reason": "Captures high-volume search traffic from new programmers looking for structured learning paths."
+            },
+            {
+              "type": "faq",
+              "title": "Python Installation FAQ",
+              "reason": "Resolves common setup issues across Windows, macOS, and Linux platforms."
+            },
+            {
+              "type": "case_study",
+              "title": "Success Stories: Python in AI and Machine Learning",
+              "reason": "Demonstrates enterprise and scientific utility to technical decision-makers."
+            }
+          ]
+        },
+        "top_services": [
+          {
+            "name": "Python Software Downloads",
+            "description": "Provides secure source code and installers for all versions of Python across multiple operating systems.",
+            "target_industry": "Software Development",
+            "target_customer": "Developers and IT Professionals",
+            "main_benefit": "Enables users to run and build Python applications locally.",
+            "source": "website_content"
+          },
+          {
+            "name": "Python Documentation",
+            "description": "Comprehensive guides, tutorials, and standard library references for Python users.",
+            "target_industry": "Education and Technology",
+            "target_customer": "Programmers and Students",
+            "main_benefit": "Provides authoritative technical guidance for writing efficient code.",
+            "source": "website_content"
+          },
+          {
+            "name": "Community Job Board",
+            "description": "A community-run job board connecting employers with Python developers.",
+            "target_industry": "Recruitment and Human Resources",
+            "target_customer": "Job Seekers and Hiring Managers",
+            "main_benefit": "Facilitates employment opportunities specifically tailored to Python expertise.",
+            "source": "website_content"
+          },
+          {
+            "name": "Python Package Index (PyPI) Integration",
+            "description": "Access to thousands of third-party community-contributed modules and packages.",
+            "target_industry": "Software Engineering",
+            "target_customer": "Software Engineers",
+            "main_benefit": "Extends the functionality of Python through open-source packages.",
+            "source": "website_content"
+          },
+          {
+            "name": "PSF Grants Program",
+            "description": "Funding rounds provided by the Python Software Foundation to support community events and projects.",
+            "target_industry": "Non-profit and Open Source",
+            "target_customer": "Community Organizers and Developers",
+            "main_benefit": "Financial backing for global Python community growth and diversity initiatives.",
+            "source": "website_content"
+          }
+        ],
+        "target_audience": {
+          "primary_audience": [
+            "Software Developers",
+            "Data Scientists",
+            "Programming Beginners"
+          ],
+          "secondary_audience": [
+            "IT Administrators",
+            "Researchers",
+            "Technical Recruiters"
+          ],
+          "industries": [
+            "Information Technology",
+            "Artificial Intelligence & Machine Learning",
+            "Academia & Research",
+            "Web Development"
+          ],
+          "business_types": [
+            "Tech Startups",
+            "Enterprise Corporations",
+            "Educational Institutions",
+            "Open Source Communities"
+          ],
+          "customer_profiles": [
+            "First-time programmer seeking easy-to-learn syntax",
+            "Data scientist building machine learning models",
+            "Backend developer creating scalable web applications"
+          ],
+          "geographic_focus": null,
+          "customer_needs": [
+            "Reliable software installers and version management",
+            "Clear, accurate technical documentation",
+            "Access to open-source libraries and modules",
+            "Networking and career advancement opportunities"
+          ],
+          "interests": [
+            "Coding and software architecture",
+            "Artificial intelligence",
+            "Open-source collaboration",
+            "Tech conferences and workshops"
+          ],
+          "marketing_segments": [
+            {
+              "segment": "Beginner Learners",
+              "business_type": "Individual / Student",
+              "requirement": "Accessible tutorials and easy-to-understand guides for first-time coders."
+            },
+            {
+              "segment": "Enterprise Developers",
+              "business_type": "Corporation",
+              "requirement": "Stable software releases, security updates, and robust standard libraries."
+            },
+            {
+              "segment": "AI & Data Science Professionals",
+              "business_type": "Tech Company / Research Lab",
+              "requirement": "Integration with powerful machine learning frameworks and package repositories."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "site": "https://basecamp.com/",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "valid": true,
+      "latency_ms": 7364,
+      "llm_calls": 1,
+      "repaired": false,
+      "tokens_in": 4461,
+      "tokens_out": 2885,
+      "cost_usd": 0.008551,
+      "grounding": {
+        "brand_name_on_site": true,
+        "services_claimed_from_site": 5,
+        "claimed_services_found_in_text": 5,
+        "competitors": 3,
+        "title_length": 59,
+        "meta_description_length": 151
+      },
+      "brand": "Basecamp",
+      "output": {
+        "brand": {
+          "name": "Basecamp",
+          "category": "Project management software",
+          "summary": "Basecamp is a famously straightforward project management and team collaboration platform. It helps businesses, teams, and non-profits manage projects, communicate company-wide, and work with clients in one organized place."
+        },
+        "competitor_analysis": {
+          "brand_overview": "Basecamp offers an all-in-one project management and team communication solution designed to replace bloated software with a straightforward, calm, and organized approach.",
+          "main_category": "Project management software",
+          "main_products_services": [
+            "Project management",
+            "Message boards",
+            "To-do lists",
+            "Hill charts",
+            "Card tables",
+            "Campfire chats",
+            "Docs and files storage",
+            "Automatic check-ins"
+          ],
+          "competitors": [
+            {
+              "name": "Asana",
+              "website": "https://asana.com",
+              "main_service": "Work management and project tracking",
+              "target_market": "Teams and enterprises of all sizes looking for flexible workflow customization",
+              "strengths": [
+                "Highly customizable workflows",
+                "Advanced task dependencies",
+                "Extensive third-party integrations ecosystem"
+              ],
+              "weaknesses": [
+                "Can feel complex and bloated compared to Basecamp",
+                "Steeper learning curve for non-technical users"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Monday.com",
+              "website": "https://monday.com",
+              "main_service": "Customizable operating system and project management",
+              "target_market": "Businesses seeking visual project tracking and automation",
+              "strengths": [
+                "Highly visual dashboards",
+                "Powerful no-code automation builder",
+                "Flexible board views"
+              ],
+              "weaknesses": [
+                "Pricing scales quickly with features and users",
+                "Can be overwhelming due to excessive customizability"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Trello",
+              "website": "https://trello.com",
+              "main_service": "Kanban-based project management",
+              "target_market": "Individuals and small teams wanting simple visual boards",
+              "strengths": [
+                "Very intuitive kanban interface",
+                "Free tier available",
+                "Quick setup"
+              ],
+              "weaknesses": [
+                "Lacks robust native communication tools like message boards and check-ins",
+                "Can become cluttered for complex, multi-layered projects"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            }
+          ],
+          "comparison_table": [
+            {
+              "attribute": "Brand Name",
+              "your_brand": "Basecamp",
+              "competitor": "Asana"
+            },
+            {
+              "attribute": "Main Service",
+              "your_brand": "All-in-one project management and team communication",
+              "competitor": "Work management and task tracking"
+            },
+            {
+              "attribute": "Target Market",
+              "your_brand": "Small to medium-sized businesses, teams, and non-profits",
+              "competitor": "Teams and enterprises of all sizes"
+            },
+            {
+              "attribute": "Key Strength",
+              "your_brand": "Simplicity, flat pricing, and all-in-one organization without bloat",
+              "competitor": "Advanced workflow customization and task dependencies"
+            },
+            {
+              "attribute": "Opportunity",
+              "your_brand": "Expand AI agent integrations and target fast-growing tech teams",
+              "competitor": "Simplify user experience for non-technical departments"
+            }
+          ],
+          "strengths": [
+            "Famously straightforward and easy-to-use interface with a short learning curve",
+            "Combines project management with built-in chat, message boards, and file storage",
+            "Affordable and flat pricing model attractive to small and medium-sized businesses",
+            "Durable infrastructure with exceptional uptime and reliable customer support"
+          ],
+          "opportunities": [
+            "Highlight modern features like Hill Charts and AI agent readiness in marketing campaigns",
+            "Target enterprises frustrated with bloated competitor software through migration guides",
+            "Expand educational content on asynchronous communication best practices"
+          ]
+        },
+        "target_search_queries": [
+          {
+            "query": "simple project management software for small business",
+            "platforms": [
+              "Google",
+              "LinkedIn"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Directly targets small business owners looking for an easy-to-use alternative to complex tools.",
+            "target_audience": "Small business owners and team leads"
+          },
+          {
+            "query": "Basecamp vs Asana project management",
+            "platforms": [
+              "Google",
+              "X"
+            ],
+            "intent": "Comparison",
+            "business_relevance": "Captures high-intent prospects evaluating Basecamp against major competitors.",
+            "target_audience": "Project managers and operations leads"
+          },
+          {
+            "query": "how to manage remote team communication without Slack",
+            "platforms": [
+              "LinkedIn",
+              "Facebook"
+            ],
+            "intent": "B2B Search",
+            "business_relevance": "Connects Basecamp's built-in chat and message board features to remote collaboration needs.",
+            "target_audience": "Remote team managers and founders"
+          },
+          {
+            "query": "best project management tool with client portal",
+            "platforms": [
+              "Google",
+              "Instagram"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Highlights Basecamp's client mode feature for agencies and client-facing businesses.",
+            "target_audience": "Agency owners and account managers"
+          },
+          {
+            "query": "calm project management software",
+            "platforms": [
+              "X",
+              "Facebook"
+            ],
+            "intent": "Inspiration",
+            "business_relevance": "Aligns with Basecamp's unique brand messaging around stress-free, organized work.",
+            "target_audience": "Overwhelmed professionals and creative directors"
+          }
+        ],
+        "seo_improvements": {
+          "primary_keyword": "project management software",
+          "secondary_keywords": [
+            "team collaboration tool",
+            "online project management",
+            "remote team communication"
+          ],
+          "long_tail_keywords": [
+            "simple project management software for small business",
+            "project management platform with client mode",
+            "best team communication and project tool"
+          ],
+          "business_keywords": [
+            "Basecamp",
+            "Hill Charts",
+            "Campfire chats",
+            "Automatic check-ins"
+          ],
+          "recommended_title": "Project Management Software & Team Collaboration | Basecamp",
+          "title_structure": "Primary Keyword | Benefit or Feature | Brand",
+          "meta_description": "Discover Basecamp, the simple project management software trusted by millions. Manage projects, collaborate with clients, and communicate in one place.",
+          "supporting_content": [
+            {
+              "type": "comparison_page",
+              "title": "Basecamp vs. Competitors",
+              "reason": "Helps prospective buyers evaluate Basecamp against Asana, Monday.com, and Trello."
+            },
+            {
+              "type": "service_page",
+              "title": "Client Mode & Client Collaboration",
+              "reason": "Showcases how agencies can safely manage client visibility on projects."
+            },
+            {
+              "type": "faq",
+              "title": "Frequently Asked Questions",
+              "reason": "Answers common questions about pricing, setup, and migration from other tools."
+            },
+            {
+              "type": "case_study",
+              "title": "Customer Success Stories",
+              "reason": "Builds trust by demonstrating how diverse industries succeed using Basecamp."
+            }
+          ]
+        },
+        "top_services": [
+          {
+            "name": "Project Management",
+            "description": "Organize tasks, assign due dates, track subtasks, and monitor progress using to-do lists, card tables, and hill charts.",
+            "target_industry": "All industries",
+            "target_customer": "Teams and project managers",
+            "main_benefit": "Keeps all project work organized and transparent in one place.",
+            "source": "website_content"
+          },
+          {
+            "name": "Message Boards",
+            "description": "Replace cluttered email chains and separate chat apps with centralized announcements and discussions.",
+            "target_industry": "All industries",
+            "target_customer": "Company-wide teams",
+            "main_benefit": "Ensures important decisions and discussions are permanently saved and easy to find.",
+            "source": "website_content"
+          },
+          {
+            "name": "Campfire Chats",
+            "description": "Real-time conversational chat for quick questions, casual conversations, and instant file sharing.",
+            "target_industry": "All industries",
+            "target_customer": "Remote and office teams",
+            "main_benefit": "Eliminates the need for separate external chat applications.",
+            "source": "website_content"
+          },
+          {
+            "name": "Client Mode",
+            "description": "Collaborate directly with clients while controlling exactly what they can see and access on each project.",
+            "target_industry": "Agency and professional services",
+            "target_customer": "Account managers and consultants",
+            "main_benefit": "Keeps clients informed without exposing internal discussions or unfinished work.",
+            "source": "website_content"
+          },
+          {
+            "name": "Automatic Check-ins",
+            "description": "Schedule recurring questions for your team and automatically compile their answers in one place.",
+            "target_industry": "All industries",
+            "target_customer": "Team leads and executives",
+            "main_benefit": "Reduces the need for status-update meetings.",
+            "source": "website_content"
+          }
+        ],
+        "target_audience": {
+          "primary_audience": [
+            "Small business owners",
+            "Project managers",
+            "Team leads",
+            "Agency directors"
+          ],
+          "secondary_audience": [
+            "Freelancers",
+            "Non-profit organizations",
+            "Remote workers",
+            "Clients"
+          ],
+          "industries": [
+            "Product development",
+            "Woodworking",
+            "Music industry",
+            "Logistics",
+            "Publishing",
+            "Event planning",
+            "Marketing",
+            "Architecture",
+            "Software design",
+            "Education"
+          ],
+          "business_types": [
+            "Small and medium-sized businesses",
+            "Agencies",
+            "Non-profits",
+            "Remote teams"
+          ],
+          "customer_profiles": [
+            "Overwhelmed founders juggling multiple apps and tabs",
+            "Operations managers looking to eliminate communication silos",
+            "Agency owners needing secure client collaboration portals"
+          ],
+          "geographic_focus": null,
+          "customer_needs": [
+            "A straightforward system to replace bloated software",
+            "Clear accountability and transparent task assignment",
+            "Reduced email clutter and miscommunication",
+            "Reliable 24/7 customer support and stable uptime"
+          ],
+          "interests": [
+            "Productivity",
+            "Asynchronous work",
+            "Remote team management",
+            "Business efficiency"
+          ],
+          "marketing_segments": [
+            {
+              "segment": "Small Business Owners",
+              "business_type": "Small and Medium-sized Businesses",
+              "requirement": "Affordable, easy-to-use software that requires minimal onboarding for staff."
+            },
+            {
+              "segment": "Agency Project Managers",
+              "business_type": "Professional Services & Agencies",
+              "requirement": "Client management controls and centralized file sharing."
+            },
+            {
+              "segment": "Remote Team Leads",
+              "business_type": "Distributed Companies",
+              "requirement": "Built-in communication tools like message boards and chat to replace scattered apps."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "site": "https://plausible.io/",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "valid": true,
+      "latency_ms": 6671,
+      "llm_calls": 1,
+      "repaired": false,
+      "tokens_in": 2708,
+      "tokens_out": 2708,
+      "cost_usd": 0.007582,
+      "grounding": {
+        "brand_name_on_site": true,
+        "services_claimed_from_site": 5,
+        "claimed_services_found_in_text": 5,
+        "competitors": 3,
+        "title_length": 61,
+        "meta_description_length": 137
+      },
+      "brand": "Plausible Analytics",
+      "output": {
+        "brand": {
+          "name": "Plausible Analytics",
+          "category": "Web Analytics Software",
+          "summary": "Plausible is a lightweight, open-source, and privacy-friendly alternative to Google Analytics. It provides clear, cookieless insights without requiring GDPR consent banners, and is hosted in the EU."
+        },
+        "competitor_analysis": {
+          "brand_overview": "Plausible Analytics offers a simple, lightweight, and privacy-compliant web analytics tool designed to replace bloated solutions like Google Analytics.",
+          "main_category": "Web Analytics",
+          "main_products_services": [
+            "Traffic-based analytics plans",
+            "Goal and revenue tracking",
+            "Funnel analysis",
+            "Search Console integration",
+            "AI assistant integration via MCP"
+          ],
+          "competitors": [
+            {
+              "name": "Google Analytics",
+              "website": "https://analytics.google.com",
+              "main_service": "Free comprehensive web analytics and tracking",
+              "target_market": "Marketers, enterprise websites, and general site owners",
+              "strengths": [
+                "Free tier available",
+                "Deep integration with Google Ads and ecosystem",
+                "Advanced machine learning and custom reporting"
+              ],
+              "weaknesses": [
+                "Privacy-invasive and requires GDPR cookie banners",
+                "Complex and difficult to use",
+                "Bloated script that slows down site speed"
+              ],
+              "source": "website_content",
+              "confidence": "high"
+            },
+            {
+              "name": "Fathom Analytics",
+              "website": "https://usefathom.com",
+              "main_service": "Privacy-focused simple web analytics",
+              "target_market": "Privacy-conscious developers and businesses",
+              "strengths": [
+                "Cookieless and privacy-first",
+                "Fast and lightweight script",
+                "Uptime monitoring features included"
+              ],
+              "weaknesses": [
+                "Smaller open-source community presence compared to Plausible",
+                "Fewer advanced enterprise team collaboration tools"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Matomo",
+              "website": "https://matomo.org",
+              "main_service": "Open-source web analytics with full data ownership",
+              "target_market": "Enterprise and privacy-focused organizations needing deep data control",
+              "strengths": [
+                "Extremely feature-rich",
+                "On-premise self-hosting option available",
+                "No data sampling"
+              ],
+              "weaknesses": [
+                "Can be complex to set up and manage",
+                "Heavier script footprint than Plausible"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            }
+          ],
+          "comparison_table": [
+            {
+              "attribute": "Brand Name",
+              "your_brand": "Plausible Analytics",
+              "competitor": "Google Analytics"
+            },
+            {
+              "attribute": "Main Service",
+              "your_brand": "Simple, privacy-friendly web analytics",
+              "competitor": "Comprehensive data tracking and advertising analytics"
+            },
+            {
+              "attribute": "Target Market",
+              "your_brand": "Websites seeking simple insights and GDPR compliance",
+              "competitor": "Marketers and advertisers globally"
+            },
+            {
+              "attribute": "Key Strength",
+              "your_brand": "Lightweight script with no cookie banners required",
+              "competitor": "Deep ecosystem integrations and free pricing tier"
+            },
+            {
+              "attribute": "Opportunity",
+              "your_brand": "Capture market share from users frustrated by GA4 complexity",
+              "competitor": "Improve privacy compliance and user experience"
+            }
+          ],
+          "strengths": [
+            "Extremely lightweight script preserving site speed",
+            "No cookies or GDPR consent banners required",
+            "Open-source transparency and EU hosting",
+            "Simple, single-page dashboard with zero learning curve"
+          ],
+          "opportunities": [
+            "Expand enterprise features to capture larger corporate migrations",
+            "Build stronger native integrations with popular CMS platforms",
+            "Promote AI traffic tracking capabilities to capitalize on emerging search trends"
+          ]
+        },
+        "target_search_queries": [
+          {
+            "query": "privacy friendly Google Analytics alternative",
+            "platforms": [
+              "Google",
+              "X"
+            ],
+            "intent": "Comparison",
+            "business_relevance": "Directly targets users looking to switch from GA to Plausible.",
+            "target_audience": "Website owners and privacy advocates"
+          },
+          {
+            "query": "cookieless web analytics for small business",
+            "platforms": [
+              "Google",
+              "LinkedIn"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Attracts businesses wanting to avoid GDPR banner fatigue.",
+            "target_audience": "Business owners and founders"
+          },
+          {
+            "query": "how to track website traffic without cookies",
+            "platforms": [
+              "Google"
+            ],
+            "intent": "B2B Search",
+            "business_relevance": "Captures educational search traffic looking for technical solutions.",
+            "target_audience": "Developers and CTOs"
+          },
+          {
+            "query": "simple open source analytics tool",
+            "platforms": [
+              "X",
+              "LinkedIn"
+            ],
+            "intent": "Inspiration",
+            "business_relevance": "Engages tech professionals interested in open-source software.",
+            "target_audience": "Software engineers and tech leads"
+          },
+          {
+            "query": "lightweight website stats dashboard",
+            "platforms": [
+              "Google",
+              "Facebook"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Targets users seeking fast, uncluttered reporting interfaces.",
+            "target_audience": "Marketers and bloggers"
+          }
+        ],
+        "seo_improvements": {
+          "primary_keyword": "Google Analytics alternative",
+          "secondary_keywords": [
+            "privacy friendly analytics",
+            "cookieless web analytics",
+            "open source analytics",
+            "lightweight website stats"
+          ],
+          "long_tail_keywords": [
+            "simple privacy friendly Google Analytics alternative",
+            "how to track website traffic without cookies",
+            "GDPR compliant web analytics tool"
+          ],
+          "business_keywords": [
+            "Plausible Analytics",
+            "EU hosted web stats",
+            "codeless goal tracking"
+          ],
+          "recommended_title": "Google Analytics Alternative | Privacy-Friendly Web Analytics",
+          "title_structure": "Primary Keyword | Benefit",
+          "meta_description": "Plausible is a lightweight, open-source Google Analytics alternative. No cookies, no personal data, and no need for GDPR consent banners.",
+          "supporting_content": [
+            {
+              "type": "comparison_page",
+              "title": "Plausible vs Google Analytics",
+              "reason": "Directly addresses objections and highlights advantages over the incumbent."
+            },
+            {
+              "type": "faq",
+              "title": "Do I need a cookie banner with Plausible?",
+              "reason": "Answers the top compliance question for potential European and global buyers."
+            },
+            {
+              "type": "case_study",
+              "title": "Why companies like HubSpot and Ghost switched to Plausible",
+              "reason": "Builds strong social proof and trust with enterprise prospects."
+            },
+            {
+              "type": "service_page",
+              "title": "AI Traffic Tracking and Analytics",
+              "reason": "Highlights modern features like tracking ChatGPT and Perplexity referrals."
+            }
+          ]
+        },
+        "top_services": [
+          {
+            "name": "Traffic-based Analytics Plans",
+            "description": "Scalable web analytics dashboards matching monthly pageview needs.",
+            "target_industry": "All industries",
+            "target_customer": "Website owners and marketing teams",
+            "main_benefit": "Clear insights without clutter or complex setup",
+            "source": "website_content"
+          },
+          {
+            "name": "Goal and Revenue Tracking",
+            "description": "Codeless tracking of file downloads, form completions, and purchases.",
+            "target_industry": "E-commerce and SaaS",
+            "target_customer": "Product managers and digital marketers",
+            "main_benefit": "Measure conversions and revenue simply",
+            "source": "website_content"
+          },
+          {
+            "name": "Funnel and User Journey Analysis",
+            "description": "Measure drop-off across fixed sequences or explore visitor paths.",
+            "target_industry": "SaaS and Digital Products",
+            "target_customer": "UX designers and growth teams",
+            "main_benefit": "Understand user behavior and conversion bottlenecks",
+            "source": "website_content"
+          },
+          {
+            "name": "Search Console Integration",
+            "description": "Connect Search Console to view search queries and organic performance directly in the dashboard.",
+            "target_industry": "Publishing and E-commerce",
+            "target_customer": "SEO specialists and content creators",
+            "main_benefit": "Track SEO content and conversions in one place",
+            "source": "website_content"
+          },
+          {
+            "name": "AI Assistant Analytics Integration",
+            "description": "Connect AI assistants through MCP to explore traffic and query stats using natural language.",
+            "target_industry": "Tech and Software",
+            "target_customer": "Developers and data-savvy founders",
+            "main_benefit": "Instant answers to traffic questions via AI",
+            "source": "website_content"
+          }
+        ],
+        "target_audience": {
+          "primary_audience": [
+            "Website owners",
+            "Founders and startup executives",
+            "Developers and engineers"
+          ],
+          "secondary_audience": [
+            "Digital marketers",
+            "SEO consultants",
+            "Privacy advocates"
+          ],
+          "industries": [
+            "SaaS",
+            "E-commerce",
+            "Publishing",
+            "Education"
+          ],
+          "business_types": [
+            "Startups",
+            "Small and medium businesses",
+            "Enterprise organizations",
+            "Open source projects"
+          ],
+          "customer_profiles": [
+            "Privacy-conscious business owners",
+            "Developers looking for lightweight tools",
+            "Marketers frustrated by GA4 complexity"
+          ],
+          "geographic_focus": "European Union and global",
+          "customer_needs": [
+            "Simple web analytics without steep learning curves",
+            "GDPR and privacy compliance without annoying cookie banners",
+            "Fast-loading websites unaffected by heavy tracking scripts",
+            "Accurate visitor data free from bot spam"
+          ],
+          "interests": [
+            "Data privacy",
+            "Open source software",
+            "Web performance and speed",
+            "Artificial intelligence tools"
+          ],
+          "marketing_segments": [
+            {
+              "segment": "Privacy-First Organizations",
+              "business_type": "EU-based or regulated companies",
+              "requirement": "100% data ownership and no cookie consent requirements."
+            },
+            {
+              "segment": "Performance-Obsessed Developers",
+              "business_type": "Tech startups and SaaS",
+              "requirement": "Ultra-lightweight script that does not slow down site speed."
+            },
+            {
+              "segment": "Frustrated GA4 Users",
+              "business_type": "General businesses and content sites",
+              "requirement": "Clean, intuitive dashboard providing essential metrics in one place."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "site": "https://www.pizzeriadelfina.com/",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "valid": true,
+      "latency_ms": 7674,
+      "llm_calls": 1,
+      "repaired": false,
+      "tokens_in": 1638,
+      "tokens_out": 2747,
+      "cost_usd": 0.007359,
+      "grounding": {
+        "brand_name_on_site": true,
+        "services_claimed_from_site": 5,
+        "claimed_services_found_in_text": 4,
+        "competitors": 3,
+        "title_length": 59,
+        "meta_description_length": 149
+      },
+      "brand": "Pizzeria Delfina",
+      "output": {
+        "brand": {
+          "name": "Pizzeria Delfina",
+          "category": "Restaurant and Pizzeria",
+          "summary": "Pizzeria Delfina is a family-owned, Neapolitan-inspired pizzeria with multiple locations across the San Francisco Bay Area. Founded by Annie and Craig Stoll, the restaurant offers farm-to-table seasonal pizzas, antipasti, piatti, beer, and wine in a warm, casual atmosphere."
+        },
+        "competitor_analysis": {
+          "brand_overview": "Pizzeria Delfina is a popular Bay Area restaurant group known for Neapolitan-inspired thin crust pizza, seasonal ingredients, and multiple locations including the Mission District, Pacific Heights, Burlingame, and Palo Alto.",
+          "main_category": "Neapolitan-Inspired Pizzeria",
+          "main_products_services": [
+            "Neapolitan-inspired pizza",
+            "Seasonal antipasti and piatti",
+            "Dine-in and takeout",
+            "Catering",
+            "Nationwide shipping via Goldbelly"
+          ],
+          "competitors": [
+            {
+              "name": "Tony's Pizza Napoletana",
+              "website": "https://tonyspizzanapoletana.com/",
+              "main_service": "Artisanal pizzas",
+              "target_market": "San Francisco pizza enthusiasts and tourists",
+              "strengths": [
+                "World Pizza Champion credentials",
+                "Extensive variety of pizza styles"
+              ],
+              "weaknesses": [
+                "Often extremely long wait times",
+                "Less focus on a multi-location Bay Area suburban footprint"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Mozzeria",
+              "website": "https://mozzeria.com/",
+              "main_service": "Wood-fired Neapolitan pizza",
+              "target_market": "San Francisco diners",
+              "strengths": [
+                "Unique community focus",
+                "Wood-fired Neapolitan style"
+              ],
+              "weaknesses": [
+                "Fewer physical locations compared to Delfina",
+                "Limited regional retail footprint"
+              ],
+              "source": "ai_suggested",
+              "confidence": "medium"
+            },
+            {
+              "name": "A16",
+              "website": "https://www.a16sf.com/",
+              "main_service": "Southern Italian restaurant and pizzeria",
+              "target_market": "Bay Area foodies seeking authentic Italian cuisine and wine",
+              "strengths": [
+                "Renowned wine program",
+                "Upscale Southern Italian menu"
+              ],
+              "weaknesses": [
+                "Higher price point",
+                "Less casual neighborhood pizzeria vibe"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            }
+          ],
+          "comparison_table": [
+            {
+              "attribute": "Brand Name",
+              "your_brand": "Pizzeria Delfina",
+              "competitor": "Tony's Pizza Napoletana"
+            },
+            {
+              "attribute": "Main Service",
+              "your_brand": "Neapolitan-inspired pizza and seasonal Italian small plates",
+              "competitor": "Award-winning multi-style artisanal pizzas"
+            },
+            {
+              "attribute": "Target Market",
+              "your_brand": "Bay Area families, foodies, and neighborhood locals",
+              "competitor": "Local pizza enthusiasts and San Francisco tourists"
+            },
+            {
+              "attribute": "Key Strength",
+              "your_brand": "Multiple convenient Bay Area locations and farm-to-table appeal",
+              "competitor": "High-profile industry awards and diverse style offerings"
+            },
+            {
+              "attribute": "Opportunity",
+              "your_brand": "Expand direct-to-consumer delivery infrastructure and digital loyalty programs",
+              "competitor": "Grow suburban footprint outside of North Beach"
+            }
+          ],
+          "strengths": [
+            "Established brand reputation with multiple popular locations across the SF Bay Area",
+            "Farm-to-table ethos with a weekly-changing seasonal menu",
+            "Strong omnichannel presence including nationwide shipping via Goldbelly and retail delivery options"
+          ],
+          "opportunities": [
+            "Expand localized digital marketing around specific suburban locations like Burlingame and Palo Alto",
+            "Enhance online ordering and delivery partnerships to capture more at-home dining market share",
+            "Promote private event and catering packages more prominently on digital channels"
+          ]
+        },
+        "target_search_queries": [
+          {
+            "query": "best Neapolitan pizza San Francisco",
+            "platforms": [
+              "Google"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Directly targets high-intent users looking for the exact style of pizza Pizzeria Delfina serves.",
+            "target_audience": "Local foodies and visitors in San Francisco"
+          },
+          {
+            "query": "Pizzeria Delfina Palo Alto menu",
+            "platforms": [
+              "Instagram"
+            ],
+            "intent": "Inspiration",
+            "business_relevance": "Captures users searching for visual confirmation of food quality and location-specific offerings.",
+            "target_audience": "Suburban diners in the Peninsula"
+          },
+          {
+            "query": "order pizza delivery Mission District SF",
+            "platforms": [
+              "Facebook"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Connects local residents wanting takeout or delivery with the Mission District branch.",
+            "target_audience": "Mission District residents"
+          },
+          {
+            "query": "where to buy Pizzeria Delfina frozen pizza",
+            "platforms": [
+              "X"
+            ],
+            "intent": "B2B Search",
+            "business_relevance": "Addresses retail availability via GoodEggs or nationwide shipping.",
+            "target_audience": "Retail grocery shoppers and fans living outside the Bay Area"
+          },
+          {
+            "query": "private events Pizzeria Delfina",
+            "platforms": [
+              "LinkedIn"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Targets corporate clients or professionals organizing group dinners and private parties.",
+            "target_audience": "Office managers and corporate event planners"
+          }
+        ],
+        "seo_improvements": {
+          "primary_keyword": "Neapolitan-inspired pizza San Francisco",
+          "secondary_keywords": [
+            "Bay Area pizzeria",
+            "San Francisco Italian restaurant",
+            "farm to table pizza"
+          ],
+          "long_tail_keywords": [
+            "best thin crust pizza in Pacific Heights",
+            "Pizzeria Delfina takeout and delivery",
+            "authentic Italian pizza Bay Area"
+          ],
+          "business_keywords": [
+            "Pizzeria Delfina",
+            "Delfina to go",
+            "Catering San Francisco"
+          ],
+          "recommended_title": "Pizzeria Delfina | Neapolitan-Inspired Pizza in SF Bay Area",
+          "title_structure": "Brand | Primary Keyword | Location",
+          "meta_description": "Discover Pizzeria Delfina for farm-to-table, Neapolitan-inspired pizza, seasonal antipasti, and wine across San Francisco, Burlingame, and Palo Alto.",
+          "supporting_content": [
+            {
+              "type": "location_page",
+              "title": "Mission District Location & Takeout",
+              "reason": "Provides specific hours, ordering links, and address details for the flagship location."
+            },
+            {
+              "type": "service_page",
+              "title": "Catering and Private Events",
+              "reason": "Captures high-value group booking and corporate catering inquiries."
+            },
+            {
+              "type": "faq",
+              "title": "Frequently Asked Questions",
+              "reason": "Answers common customer inquiries regarding reservations, dietary options, and nationwide shipping."
+            }
+          ]
+        },
+        "top_services": [
+          {
+            "name": "Dine-In Restaurant Service",
+            "description": "Warm, casual dining experience featuring Neapolitan-inspired pizzas and seasonal small plates.",
+            "target_industry": "Hospitality and Dining",
+            "target_customer": "Local residents, families, and foodies",
+            "main_benefit": "Enjoy fresh, handmade food in a vibrant neighborhood atmosphere.",
+            "source": "website_content"
+          },
+          {
+            "name": "Takeout and Delivery",
+            "description": "Convenient ordering options for enjoying Pizzeria Delfina meals at home.",
+            "target_industry": "Food Delivery",
+            "target_customer": "Busy professionals and local households",
+            "main_benefit": "Quick access to restaurant-quality pizza from home.",
+            "source": "website_content"
+          },
+          {
+            "name": "Catering",
+            "description": "Catering services for gatherings and events featuring signature menu items.",
+            "target_industry": "Event Catering",
+            "target_customer": "Event planners and hosts",
+            "main_benefit": "Bring authentic local favorite dishes to private parties and gatherings.",
+            "source": "website_content"
+          },
+          {
+            "name": "Large Parties and Private Events",
+            "description": "Dedicated hosting space and accommodations for private celebrations and group dining.",
+            "target_industry": "Event Hosting",
+            "target_customer": "Groups, families, and corporate teams",
+            "main_benefit": "Seamless coordination and group-friendly dining experiences.",
+            "source": "website_content"
+          },
+          {
+            "name": "Nationwide Shipping via Goldbelly",
+            "description": "Shipping award-winning pizzas directly to doorsteps nationwide.",
+            "target_industry": "E-commerce Food Shipping",
+            "target_customer": "Expatriated Bay Area fans and food enthusiasts nationwide",
+            "main_benefit": "Experience Pizzeria Delfina pizza anywhere in the country.",
+            "source": "website_content"
+          }
+        ],
+        "target_audience": {
+          "primary_audience": [
+            "San Francisco Bay Area residents",
+            "Local food enthusiasts"
+          ],
+          "secondary_audience": [
+            "Tourists visiting the Bay Area",
+            "Ex-locals seeking nostalgic taste of SF"
+          ],
+          "industries": [
+            "Food and Beverage",
+            "Hospitality",
+            "Events and Entertainment"
+          ],
+          "business_types": [
+            "B2C Dining",
+            "Private Event Hosting",
+            "Food Retail"
+          ],
+          "customer_profiles": [
+            "Neighborhood locals",
+            "Families looking for casual dining",
+            "Corporate event organizers"
+          ],
+          "geographic_focus": "San Francisco Bay Area (Mission District, Pacific Heights, Burlingame, Palo Alto)",
+          "customer_needs": [
+            "High-quality, fresh, farm-to-table food",
+            "Convenient takeout and delivery options",
+            "Warm and welcoming neighborhood atmosphere"
+          ],
+          "interests": [
+            "Authentic Italian cuisine",
+            "Natural wine and craft beer",
+            "Local artisanal food scenes"
+          ],
+          "marketing_segments": [
+            {
+              "segment": "Local Neighborhood Diners",
+              "business_type": "B2C",
+              "requirement": "Consistent quality, casual ambiance, and easy dine-in or reservation access."
+            },
+            {
+              "segment": "Suburban Families",
+              "business_type": "B2C",
+              "requirement": "Family-friendly dining options in locations like Burlingame and Palo Alto."
+            },
+            {
+              "segment": "Corporate and Private Event Hosts",
+              "business_type": "B2B / B2C",
+              "requirement": "Reliable catering packages and private party accommodations."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "site": "https://tartinebakery.com/",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "valid": true,
+      "latency_ms": 7136,
+      "llm_calls": 1,
+      "repaired": false,
+      "tokens_in": 1706,
+      "tokens_out": 2691,
+      "cost_usd": 0.007239,
+      "grounding": {
+        "brand_name_on_site": true,
+        "services_claimed_from_site": 5,
+        "claimed_services_found_in_text": 3,
+        "competitors": 3,
+        "title_length": 54,
+        "meta_description_length": 152
+      },
+      "brand": "Tartine Bakery",
+      "output": {
+        "brand": {
+          "name": "Tartine Bakery",
+          "category": "Bakery and Cafe",
+          "summary": "Tartine Bakery is an acclaimed artisan bakery known for its iconic country bread, pastries, and cakes with locations across the San Francisco Bay Area, Los Angeles, and South Korea. Founded by Elisabeth Pruiett and Chad Robertson, the business emphasizes modern craft, high-quality ingredients, and warm customer experiences."
+        },
+        "competitor_analysis": {
+          "brand_overview": "Tartine Bakery is a premier artisan bakery brand widely recognized for its sourdough bread and high-end pastries, offering multiple physical locations and nationwide shipping via partners.",
+          "main_category": "Artisan Bakery and Cafe",
+          "main_products_services": [
+            "Country Bread and Artisanal Loaves",
+            "Cakes and Tarts",
+            "Pastries",
+            "Nationwide Shipping",
+            "Gift Cards"
+          ],
+          "competitors": [
+            {
+              "name": "Boudin Bakery",
+              "website": "https://boudinbakery.com",
+              "main_service": "Sourdough bread and casual dining",
+              "target_market": "Tourists and locals in San Francisco",
+              "strengths": [
+                "Historic SF brand recognition",
+                "Large scale operations and sit-down cafes"
+              ],
+              "weaknesses": [
+                "More commercialized feel compared to Tartine's modern craft positioning"
+              ],
+              "source": "ai_suggested",
+              "confidence": "high"
+            },
+            {
+              "name": "Arsicault Bakery",
+              "website": null,
+              "main_service": "French pastries and croissants",
+              "target_market": "SF pastry enthusiasts",
+              "strengths": [
+                "Cult following for specific items like croissants",
+                "Strong local acclaim"
+              ],
+              "weaknesses": [
+                "Smaller geographic footprint",
+                "Limited nationwide shipping options"
+              ],
+              "source": "ai_suggested",
+              "confidence": "medium"
+            },
+            {
+              "name": "Model Bakery",
+              "website": "https://themodelbakery.com",
+              "main_service": "Artisanal baked goods and English muffins",
+              "target_market": "Bay Area locals and food tourists",
+              "strengths": [
+                "Famous English muffins featured widely in media",
+                "Strong regional presence"
+              ],
+              "weaknesses": [
+                "Fewer international and multi-city locations than Tartine"
+              ],
+              "source": "ai_suggested",
+              "confidence": "medium"
+            }
+          ],
+          "comparison_table": [
+            {
+              "attribute": "Brand Name",
+              "your_brand": "Tartine Bakery",
+              "competitor": "Boudin Bakery"
+            },
+            {
+              "attribute": "Main Service",
+              "your_brand": "Artisanal sourdough, pastries, and pre-ordered cakes",
+              "competitor": "Sourdough bread and casual dining"
+            },
+            {
+              "attribute": "Target Market",
+              "your_brand": "Food enthusiasts, local communities in SF and LA, nationwide shipping customers",
+              "competitor": "Tourists and local families in San Francisco"
+            },
+            {
+              "attribute": "Key Strength",
+              "your_brand": "Iconic country bread recipe, multiple acclaimed locations, cookbook author prestige",
+              "competitor": "Historic heritage and large-scale tourist appeal"
+            },
+            {
+              "attribute": "Opportunity",
+              "your_brand": "Expand direct e-commerce capabilities beyond third-party shipping platforms",
+              "competitor": "Enhance modern craft positioning and product line innovation"
+            }
+          ],
+          "strengths": [
+            "Globally recognized baking books and recipes authored by founders",
+            "Strong multi-city presence in high-demand markets like the San Francisco Bay Area and Los Angeles",
+            "Established brand prestige associated with modern craft and quality ingredients"
+          ],
+          "opportunities": [
+            "Develop a proprietary direct-to-consumer nationwide shipping platform to reduce reliance on third parties like Goldbelly",
+            "Expand digital marketing efforts to highlight baking education and behind-the-scenes craft",
+            "Introduce digital loyalty programs across all physical locations"
+          ]
+        },
+        "target_search_queries": [
+          {
+            "query": "Tartine Bakery San Francisco locations",
+            "platforms": [
+              "Google"
+            ],
+            "intent": "Service Search",
+            "business_relevance": "Drives foot traffic to specific brick-and-mortar storefronts.",
+            "target_audience": "Locals and tourists looking to visit the bakery."
+          },
+          {
+            "query": "order custom celebration cake SF",
+            "platforms": [
+              "Instagram"
+            ],
+            "intent": "Inspiration",
+            "business_relevance": "Captures users seeking high-end cakes for special events.",
+            "target_audience": "Local customers planning parties or celebrations."
+          },
+          {
+            "query": "Tartine country loaf recipe book",
+            "platforms": [
+              "X"
+            ],
+            "intent": "B2B Search",
+            "business_relevance": "Connects with baking hobbyists and culinary professionals interested in the brand's publications.",
+            "target_audience": "Home bakers and culinary enthusiasts."
+          },
+          {
+            "query": "best artisan sourdough bread delivery",
+            "platforms": [
+              "Facebook"
+            ],
+            "intent": "Comparison",
+            "business_relevance": "Targets consumers looking for nationwide shipping options.",
+            "target_audience": "Food lovers living outside of SF and LA."
+          },
+          {
+            "query": "Tartine Bakery career opportunities baker",
+            "platforms": [
+              "LinkedIn"
+            ],
+            "intent": "B2B Search",
+            "business_relevance": "Attracts skilled hospitality and culinary talent for open roles.",
+            "target_audience": "Professional bakers and restaurant managers."
+          }
+        ],
+        "seo_improvements": {
+          "primary_keyword": "artisan bakery San Francisco",
+          "secondary_keywords": [
+            "sourdough bread delivery",
+            "special order cakes SF",
+            "Tartine pastries"
+          ],
+          "long_tail_keywords": [
+            "where to buy Tartine country loaf in Los Angeles",
+            "order custom celebration cakes San Francisco bakery"
+          ],
+          "business_keywords": [
+            "Tartine Bakery",
+            "Chad Robertson bread",
+            "Tartine manufactory"
+          ],
+          "recommended_title": "Tartine Bakery | Artisan Bread & Pastries in SF and LA",
+          "title_structure": "Primary Keyword | Benefit | Brand",
+          "meta_description": "Discover Tartine Bakery for iconic country bread, artisan pastries, and special order cakes. Visit our locations in San Francisco and Los Angeles today.",
+          "supporting_content": [
+            {
+              "type": "location_page",
+              "title": "Bay Area & Los Angeles Locations",
+              "reason": "Helps local customers quickly find addresses, hours, and pickup details for each cafe."
+            },
+            {
+              "type": "service_page",
+              "title": "Special Order Cakes and Tarts",
+              "reason": "Provides clear instructions, lead times, and menu options for customers planning events."
+            },
+            {
+              "type": "article",
+              "title": "Our Bread and Craft Story",
+              "reason": "Builds brand authority and connects with consumers who value sustainable sourcing and baking heritage."
+            }
+          ]
+        },
+        "top_services": [
+          {
+            "name": "In-Store Bakery & Cafe",
+            "description": "Daily service of fresh artisan breads, morning pastries, and coffee at multiple physical locations.",
+            "target_industry": "Food and Beverage",
+            "target_customer": "Local residents and food tourists",
+            "main_benefit": "Access to world-class fresh baked goods and warm cafe experiences.",
+            "source": "website_content"
+          },
+          {
+            "name": "Special Order Cakes and Tarts",
+            "description": "Custom pre-ordered cakes and tarts for special events and celebrations, available for pickup in SF.",
+            "target_industry": "Events and Hospitality",
+            "target_customer": "Local celebration planners and families",
+            "main_benefit": "High-end, expertly crafted desserts for milestone events.",
+            "source": "website_content"
+          },
+          {
+            "name": "Nationwide Shipping",
+            "description": "Selected bakery items shipped across the country via fulfillment partners.",
+            "target_industry": "E-commerce Food Retail",
+            "target_customer": "Fans of the bakery living outside California",
+            "main_benefit": "Ability to enjoy signature Tartine products anywhere in the US.",
+            "source": "website_content"
+          },
+          {
+            "name": "Gift Cards",
+            "description": "Digital gift cards redeemable at participating Tartine Bakery locations.",
+            "target_industry": "Retail",
+            "target_customer": "Friends and family of bakery patrons",
+            "main_benefit": "Convenient gifting option for bakery lovers.",
+            "source": "website_content"
+          },
+          {
+            "name": "Culinary Publishing & Education",
+            "description": "Published books detailing professional baking techniques and recipes for home practitioners.",
+            "target_industry": "Publishing",
+            "target_customer": "Home bakers and culinary students",
+            "main_benefit": "Learn the secret techniques behind iconic artisan bread making.",
+            "source": "website_content"
+          }
+        ],
+        "target_audience": {
+          "primary_audience": [
+            "Local food enthusiasts",
+            "Coffee and pastry lovers",
+            "Home bakers"
+          ],
+          "secondary_audience": [
+            "Tourists visiting San Francisco and Los Angeles",
+            "Event hosts looking for custom cakes",
+            "Culinary professionals"
+          ],
+          "industries": [
+            "Food & Beverage",
+            "Hospitality",
+            "Culinary Arts"
+          ],
+          "business_types": [
+            "B2C Retail",
+            "Cafe and Bakery"
+          ],
+          "customer_profiles": [
+            "Urban professionals seeking high-quality daily food experiences",
+            "Food tourists seeking iconic regional dining spots",
+            "Dedicated home baking hobbyists"
+          ],
+          "geographic_focus": "San Francisco Bay Area, Los Angeles, and South Korea, with nationwide US shipping capabilities.",
+          "customer_needs": [
+            "High-quality, artisanal baked goods made with thoughtful ingredients",
+            "Reliable pre-ordering options for special events and celebrations",
+            "Authentic culinary experiences and expert baking knowledge"
+          ],
+          "interests": [
+            "Artisanal food and sourdough baking",
+            "Specialty coffee culture",
+            "Gourmet dining and cookbooks"
+          ],
+          "marketing_segments": [
+            {
+              "segment": "Local Community Regulars",
+              "business_type": "B2C Consumer",
+              "requirement": "Fresh daily bread, morning pastries, and a welcoming neighborhood cafe environment."
+            },
+            {
+              "segment": "Event Planners",
+              "business_type": "B2C Consumer",
+              "requirement": "Reliable pre-ordering services for premium celebration cakes with clear lead times."
+            },
+            {
+              "segment": "Baking Enthusiasts",
+              "business_type": "B2C Consumer",
+              "requirement": "Access to instructional books, ingredient transparency, and masterclass-level recipes."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "site": "https://www.python.org/",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "valid": false,
+      "error": "gemini: Gemini API error 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "site": "https://basecamp.com/",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "valid": false,
+      "error": "gemini: Gemini API error 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "site": "https://plausible.io/",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "valid": false,
+      "error": "gemini: Gemini API error 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "site": "https://www.pizzeriadelfina.com/",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "valid": false,
+      "error": "gemini: Gemini API error 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "site": "https://tartinebakery.com/",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "valid": false,
+      "error": "gemini: Gemini API error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 15h35.070063281s."
+    }
+  ]
+}

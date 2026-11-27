@@ -1,0 +1,321 @@
+{
+  "success": true,
+  "website": "https://www.python.org/",
+  "brand": {
+    "name": "Python.org",
+    "category": "Programming Language & Open Source Software",
+    "summary": "Python.org is the official home of the Python programming language, managed by the Python Software Foundation. It provides software downloads, comprehensive documentation, community resources, and tools for developers and organizations worldwide."
+  },
+  "analysis": {
+    "competitor_analysis": {
+      "brand_overview": "Python.org serves as the central hub for the Python programming language, offering documentation, source code downloads, community job boards, and educational guides for developers, scientists, and engineers.",
+      "main_category": "Programming Languages and Developer Ecosystems",
+      "main_products_services": [
+        "Python Software Downloads",
+        "Documentation & Standard Library Guides",
+        "Python Package Index (PyPI) Access",
+        "Community Job Board",
+        "PSF Grants & Membership"
+      ],
+      "competitors": [
+        {
+          "name": "Node.js",
+          "website": "https://nodejs.org/",
+          "main_service": "JavaScript runtime environment and ecosystem",
+          "target_market": "Web developers, backend engineers, and full-stack developers",
+          "strengths": [
+            "Massive ecosystem via npm",
+            "Asynchronous I/O performance",
+            "Unified language for frontend and backend"
+          ],
+          "weaknesses": [
+            "Less dominant in artificial intelligence and machine learning compared to Python",
+            "Callback-heavy legacy code patterns"
+          ],
+          "source": "ai_suggested",
+          "confidence": "high"
+        },
+        {
+          "name": "Java",
+          "website": "https://www.java.com/",
+          "main_service": "General-purpose programming language and computing platform",
+          "target_market": "Enterprise software developers, large corporations, and Android developers",
+          "strengths": [
+            "Extensive enterprise adoption",
+            "Strong backward compatibility",
+            "Robust multi-threading and performance"
+          ],
+          "weaknesses": [
+            "Verbose syntax compared to Python",
+            "Slower developer velocity for prototyping and scripting"
+          ],
+          "source": "ai_suggested",
+          "confidence": "high"
+        },
+        {
+          "name": "Rust",
+          "website": "https://www.rust-lang.org/",
+          "main_service": "Systems programming language focused on safety and performance",
+          "target_market": "Systems programmers, embedded developers, and performance-critical software engineers",
+          "strengths": [
+            "Memory safety without garbage collection",
+            "Blazing fast execution speed",
+            "Growing popularity in systems and web assembly"
+          ],
+          "weaknesses": [
+            "Steep learning curve for beginners",
+            "Smaller ecosystem for data science and machine learning"
+          ],
+          "source": "ai_suggested",
+          "confidence": "high"
+        }
+      ],
+      "comparison_table": [
+        {
+          "attribute": "Brand Name",
+          "your_brand": "Python.org",
+          "competitor": "Node.js"
+        },
+        {
+          "attribute": "Main Service",
+          "your_brand": "Programming language ecosystem and documentation",
+          "competitor": "JavaScript runtime environment and package manager"
+        },
+        {
+          "attribute": "Target Market",
+          "your_brand": "Beginners, data scientists, AI engineers, backend developers",
+          "competitor": "Web developers, full-stack engineers, backend developers"
+        },
+        {
+          "attribute": "Key Strength",
+          "your_brand": "Industry standard for AI, ML, and data science with readable syntax",
+          "competitor": "Massive package ecosystem and unified frontend-backend language"
+        },
+        {
+          "attribute": "Opportunity",
+          "your_brand": "Enhance mobile application deployment and browser-based execution",
+          "competitor": "Expand further into heavy scientific computing and AI model training"
+        }
+      ],
+      "strengths": [
+        "De facto standard for artificial intelligence and machine learning applications",
+        "Extensive, highly readable syntax favored by beginners and experts alike",
+        "Strong backing by the Python Software Foundation and an active global community",
+        "Vast repository of third-party modules via PyPI"
+      ],
+      "opportunities": [
+        "Improve mobile and frontend development tooling to compete with unified web languages",
+        "Expand interactive in-browser learning environments directly on the homepage",
+        "Enhance performance optimization initiatives for core execution speed"
+      ]
+    },
+    "target_search_queries": [
+      {
+        "query": "download python latest version",
+        "platforms": [
+          "Google"
+        ],
+        "intent": "Service Search",
+        "business_relevance": "Drives direct downloads of the core product and installers.",
+        "target_audience": "Developers and students setting up their programming environment."
+      },
+      {
+        "query": "python beginner programming guide",
+        "platforms": [
+          "Google",
+          "X"
+        ],
+        "intent": "Inspiration",
+        "business_relevance": "Attracts new users and drives adoption of the language.",
+        "target_audience": "First-time programmers and career switchers."
+      },
+      {
+        "query": "python developer jobs board",
+        "platforms": [
+          "LinkedIn"
+        ],
+        "intent": "B2B Search",
+        "business_relevance": "Connects hiring companies with qualified Python developers.",
+        "target_audience": "Employers, recruiters, and job seekers."
+      },
+      {
+        "query": "python standard library documentation",
+        "platforms": [
+          "Google"
+        ],
+        "intent": "Service Search",
+        "business_relevance": "Provides essential technical reference for active developers.",
+        "target_audience": "Active software engineers and data scientists."
+      },
+      {
+        "query": "python data science libraries framework",
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ],
+        "intent": "Inspiration",
+        "business_relevance": "Highlights Python utility in high-growth technology sectors.",
+        "target_audience": "Students, hobbyists, and tech enthusiasts."
+      }
+    ],
+    "search_volume_note": "Search volumes and rankings are not included. They need a keyword data source such as Google Keyword Planner, which this service does not use.",
+    "seo_improvements": {
+      "primary_keyword": "Python programming language",
+      "secondary_keywords": [
+        "Python download",
+        "Python documentation",
+        "Python software",
+        "learn Python"
+      ],
+      "long_tail_keywords": [
+        "how to download Python for beginners",
+        "Python standard library documentation",
+        "Python community job board"
+      ],
+      "business_keywords": [
+        "Python Software Foundation",
+        "PyPI packages",
+        "open source software license"
+      ],
+      "recommended_title": "Welcome to Python.org: The Python Programming Language",
+      "title_structure": "Primary Keyword | Brand Focus",
+      "meta_description": "Discover Python, the versatile open-source programming language. Access official downloads, comprehensive documentation, tutorials, and the developer community.",
+      "supporting_content": [
+        {
+          "type": "faq",
+          "title": "Python Beginner FAQ",
+          "reason": "Addresses common questions for first-time programmers and helps guide their initial setup."
+        },
+        {
+          "type": "service_page",
+          "title": "Python Job Board",
+          "reason": "Connects employers with Python developers through the community-run platform."
+        },
+        {
+          "type": "article",
+          "title": "Python in AI and Machine Learning",
+          "reason": "Showcases Python's dominance and utility in modern machine learning stacks."
+        }
+      ]
+    },
+    "top_services": [
+      {
+        "name": "Python Software Downloads",
+        "description": "Access to source code and installers for all versions of Python across multiple operating systems.",
+        "target_industry": "Software Development & Technology",
+        "target_customer": "Developers and Engineers",
+        "main_benefit": "Enables users to run and execute Python programs on any system.",
+        "source": "website_content"
+      },
+      {
+        "name": "Python Documentation",
+        "description": "Comprehensive guides, tutorials, and standard library references for Python developers.",
+        "target_industry": "Education & Software Development",
+        "target_customer": "Programmers and Students",
+        "main_benefit": "Provides accurate technical guidance to build and troubleshoot code.",
+        "source": "website_content"
+      },
+      {
+        "name": "Python Package Index (PyPI)",
+        "description": "Repository hosting thousands of third-party modules and libraries for Python.",
+        "target_industry": "Software Development & Data Science",
+        "target_customer": "Software Engineers",
+        "main_benefit": "Extends the functionality of Python with community-contributed tools.",
+        "source": "website_content"
+      },
+      {
+        "name": "Community Job Board",
+        "description": "A relaunch community-run job board for hiring Python-related positions or finding work.",
+        "target_industry": "Recruitment & Technology",
+        "target_customer": "Job Seekers and Hiring Managers",
+        "main_benefit": "Facilitates career opportunities within the Python ecosystem.",
+        "source": "website_content"
+      },
+      {
+        "name": "PSF Grants Program",
+        "description": "Twice-yearly funding rounds to support Python community events, workshops, and initiatives.",
+        "target_industry": "Non-Profit & Open Source Community",
+        "target_customer": "Community Organizers and Contributors",
+        "main_benefit": "Financial support to grow and protect the international Python community.",
+        "source": "website_content"
+      }
+    ],
+    "target_audience": {
+      "primary_audience": [
+        "Software Developers",
+        "Data Scientists",
+        "Machine Learning Engineers"
+      ],
+      "secondary_audience": [
+        "Beginner Programmers",
+        "Students",
+        "Educators",
+        "IT System Administrators"
+      ],
+      "industries": [
+        "Information Technology",
+        "Artificial Intelligence",
+        "Data Analytics",
+        "Web Development",
+        "Scientific Research"
+      ],
+      "business_types": [
+        "Tech Startups",
+        "Enterprise Software Companies",
+        "Educational Institutions",
+        "Research Organizations"
+      ],
+      "customer_profiles": [
+        "Full-stack Developer",
+        "AI Researcher",
+        "First-time Coding Student",
+        "DevOps Engineer"
+      ],
+      "geographic_focus": null,
+      "customer_needs": [
+        "Reliable and fast programming language installers",
+        "Clear and comprehensive technical documentation",
+        "Access to open-source libraries and modules",
+        "Employment opportunities and community networking"
+      ],
+      "interests": [
+        "Coding",
+        "Artificial Intelligence",
+        "Open Source Software",
+        "Tech Conferences",
+        "Data Science"
+      ],
+      "marketing_segments": [
+        {
+          "segment": "Beginner Learners",
+          "business_type": "Educational / Individual",
+          "requirement": "Easy-to-understand tutorials and straightforward installation guides."
+        },
+        {
+          "segment": "Enterprise AI Teams",
+          "business_type": "Tech Enterprise",
+          "requirement": "Robust libraries, stable runtime versions, and extensive documentation."
+        },
+        {
+          "segment": "Open Source Contributors",
+          "business_type": "Community / Non-Profit",
+          "requirement": "Clear licensing guidelines, grants, and collaboration platforms."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "tokens_in": 1892,
+    "tokens_out": 2691,
+    "latency_ms": 7496,
+    "llm_calls": 1,
+    "cached": false,
+    "pages_analysed": [
+      "https://www.python.org/",
+      "https://www.python.org/about/"
+    ],
+    "content_chars": 5242
+  }
+}

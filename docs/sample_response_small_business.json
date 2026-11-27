@@ -1,0 +1,319 @@
+{
+  "success": true,
+  "website": "https://www.tartinebakery.com/",
+  "brand": {
+    "name": "Tartine Bakery",
+    "category": "Artisanal Bakery & Cafe",
+    "summary": "Tartine Bakery is an iconic San Francisco-based artisanal bakery known for its signature country loaves, pastries, cakes, and warm hospitality. Founded by Elisabeth Pruiett and Chad Robertson, the brand has expanded to multiple locations across the Bay Area, Los Angeles, and internationally, while also offering nationwide shipping."
+  },
+  "analysis": {
+    "competitor_analysis": {
+      "brand_overview": "Tartine Bakery is a premier artisanal bakery brand renowned for high-end craft bread, pastries, and a strong culinary heritage rooted in California.",
+      "main_category": "Artisanal Bakery",
+      "main_products_services": [
+        "Artisan Bread",
+        "Cakes and Tarts",
+        "Pastries",
+        "Nationwide Shipping via Goldbelly",
+        "Gift Cards"
+      ],
+      "competitors": [
+        {
+          "name": "Boudin Bakery",
+          "website": "https://boudinbakery.com/",
+          "main_service": "Sourdough bread and bakery cafe meals",
+          "target_market": "Tourists and locals in the San Francisco Bay Area",
+          "strengths": [
+            "Historic brand recognition",
+            "Multiple tourist-heavy locations",
+            "Sit-down cafe dining"
+          ],
+          "weaknesses": [
+            "More commercialized feel",
+            "Less focus on modern artisanal pastry craft compared to Tartine"
+          ],
+          "source": "ai_suggested",
+          "confidence": "high"
+        },
+        {
+          "name": "Arsicault Bakery",
+          "website": null,
+          "main_service": "French pastries and croissants",
+          "target_market": "SF locals and pastry enthusiasts",
+          "strengths": [
+            "Extremely high local acclaim for croissants",
+            "Authentic French style"
+          ],
+          "weaknesses": [
+            "Limited footprint compared to Tartine's multi-city presence",
+            "No nationwide shipping"
+          ],
+          "source": "ai_suggested",
+          "confidence": "medium"
+        },
+        {
+          "name": "Model Bakery",
+          "website": "https://themodelbakery.com/",
+          "main_service": "Artisanal breads and English muffins",
+          "target_market": "Napa Valley locals and visitors",
+          "strengths": [
+            "Iconic English muffins featured widely in media",
+            "Strong regional loyal following"
+          ],
+          "weaknesses": [
+            "Smaller geographic reach than Tartine",
+            "Fewer retail locations"
+          ],
+          "source": "ai_suggested",
+          "confidence": "medium"
+        }
+      ],
+      "comparison_table": [
+        {
+          "attribute": "Brand Name",
+          "your_brand": "Tartine Bakery",
+          "competitor": "Boudin Bakery"
+        },
+        {
+          "attribute": "Main Service",
+          "your_brand": "Artisanal bread, pastries, and specialty cakes",
+          "competitor": "Traditional sourdough bread and cafe dining"
+        },
+        {
+          "attribute": "Target Market",
+          "your_brand": "Food enthusiasts, urban professionals, and nationwide bread lovers",
+          "competitor": "Tourists and Bay Area residents"
+        },
+        {
+          "attribute": "Key Strength",
+          "your_brand": "Globally recognized modern craft and published baking books",
+          "competitor": "Deep historical roots in San Francisco sourdough"
+        },
+        {
+          "attribute": "Opportunity",
+          "your_brand": "Expand direct e-commerce fulfillment beyond third-party platforms",
+          "competitor": "Enhance modern artisanal pastry offerings"
+        }
+      ],
+      "strengths": [
+        "Iconic brand status with global culinary recognition",
+        "Published bestselling baking books establishing industry authority",
+        "Multi-city presence across California and international markets",
+        "Nationwide shipping partnerships"
+      ],
+      "opportunities": [
+        "Expand direct-to-consumer digital ordering and loyalty programs",
+        "Increase marketing around cookbook releases and masterclasses",
+        "Grow local delivery partnerships in existing metro areas"
+      ]
+    },
+    "target_search_queries": [
+      {
+        "query": "best sourdough bread San Francisco",
+        "platforms": [
+          "Google",
+          "Instagram"
+        ],
+        "intent": "Service Search",
+        "business_relevance": "Directly targets customers looking for Tartine's signature product category.",
+        "target_audience": "Tourists and local foodies"
+      },
+      {
+        "query": "Tartine Bakery special order cakes LA",
+        "platforms": [
+          "Google",
+          "Facebook"
+        ],
+        "intent": "B2B Search",
+        "business_relevance": "Captures high-intent local customers looking to purchase celebration cakes.",
+        "target_audience": "Local event planners and residents"
+      },
+      {
+        "query": "buy Tartine bread online Goldbelly",
+        "platforms": [
+          "Google",
+          "X"
+        ],
+        "intent": "Service Search",
+        "business_relevance": "Directs out-of-market fans to Tartine's nationwide shipping channel.",
+        "target_audience": "National fans living outside SF and LA"
+      },
+      {
+        "query": "Tartine Bakery pastry menu and locations",
+        "platforms": [
+          "Instagram",
+          "LinkedIn"
+        ],
+        "intent": "Inspiration",
+        "business_relevance": "Engages visual-first platform users looking for cafe spots and menu items.",
+        "target_audience": "Local professionals and food enthusiasts"
+      },
+      {
+        "query": "Tartine bread book recipes",
+        "platforms": [
+          "Google",
+          "Facebook"
+        ],
+        "intent": "Inspiration",
+        "business_relevance": "Capitalizes on home bakers searching for the brand's famous published recipes.",
+        "target_audience": "Home baking hobbyists"
+      }
+    ],
+    "search_volume_note": "Search volumes and rankings are not included. They need a keyword data source such as Google Keyword Planner, which this service does not use.",
+    "seo_improvements": {
+      "primary_keyword": "Tartine Bakery",
+      "secondary_keywords": [
+        "artisanal bread SF",
+        "special order cakes",
+        "Tartine country loaf",
+        "bakery Los Angeles"
+      ],
+      "long_tail_keywords": [
+        "order Tartine country loaf nationwide",
+        "special order cakes Tartine Bakery Guerrero St",
+        "buy Tartine gift cards online"
+      ],
+      "business_keywords": [
+        "bakery",
+        "pastries",
+        "country loaf",
+        "cafe",
+        "bread"
+      ],
+      "recommended_title": "Tartine Bakery | Artisanal Bread, Pastries & Cakes",
+      "title_structure": "Primary Keyword | Benefit & Offerings",
+      "meta_description": "Experience Tartine Bakery for iconic country loaves, artisanal pastries, and special order cakes. Visit our locations in SF and LA or order nationwide.",
+      "supporting_content": [
+        {
+          "type": "location_page",
+          "title": "Bay Area & Los Angeles Locations",
+          "reason": "Helps local customers find addresses, hours, and menu specifics for each cafe."
+        },
+        {
+          "type": "service_page",
+          "title": "Special Order Cakes & Tarts",
+          "reason": "Provides clear instructions, lead times, and pickup details for celebration orders."
+        },
+        {
+          "type": "faq",
+          "title": "Nationwide Shipping & Ordering FAQ",
+          "reason": "Answers customer questions regarding Goldbelly shipping and product availability."
+        }
+      ]
+    },
+    "top_services": [
+      {
+        "name": "Artisanal Bread & Pastries",
+        "description": "Daily baked fresh sourdough country loaves, croissants, and morning pastries.",
+        "target_industry": "Food & Beverage",
+        "target_customer": "Local consumers and food lovers",
+        "main_benefit": "Unmatched texture, flavor, and artisanal quality",
+        "source": "website_content"
+      },
+      {
+        "name": "Special Order Cakes & Tarts",
+        "description": "Custom celebration cakes and tarts available for pre-order with local pickup.",
+        "target_industry": "Events & Hospitality",
+        "target_customer": "Local residents celebrating milestones",
+        "main_benefit": "High-end custom desserts for special occasions",
+        "source": "website_content"
+      },
+      {
+        "name": "Nationwide Shipping",
+        "description": "Delivery of signature items across the US via Goldbelly.",
+        "target_industry": "E-commerce Food Delivery",
+        "target_customer": "National fans outside SF and LA",
+        "main_benefit": "Access to iconic Tartine items anywhere in the country",
+        "source": "website_content"
+      },
+      {
+        "name": "Gift Cards",
+        "description": "Digital gift cards redeemable across SF and LA locations.",
+        "target_industry": "Retail",
+        "target_customer": "Gift givers and regular cafe patrons",
+        "main_benefit": "Convenient gifting option for bakery enthusiasts",
+        "source": "website_content"
+      },
+      {
+        "name": "Baking Books & Publications",
+        "description": "Published cookbooks sharing the art and secrets of Tartine baking.",
+        "target_industry": "Publishing & Education",
+        "target_customer": "Home bakers and culinary students",
+        "main_benefit": "Learn professional baking techniques at home",
+        "source": "website_content"
+      }
+    ],
+    "target_audience": {
+      "primary_audience": [
+        "Local food enthusiasts",
+        "Urban professionals",
+        "Home bakers"
+      ],
+      "secondary_audience": [
+        "Tourists",
+        "Event hosts",
+        "National fans"
+      ],
+      "industries": [
+        "Food & Beverage",
+        "Hospitality",
+        "Culinary Arts"
+      ],
+      "business_types": [
+        "B2C Retail",
+        "E-commerce",
+        "Food Service"
+      ],
+      "customer_profiles": [
+        "Morning coffee and pastry commuters",
+        "Weekend brunch seekers",
+        "Home baking hobbyists",
+        "Event planners needing custom cakes"
+      ],
+      "geographic_focus": "San Francisco Bay Area, Los Angeles, and nationwide via shipping",
+      "customer_needs": [
+        "High-quality daily bread and fresh pastries",
+        "Reliable custom cake ordering for events",
+        "Access to iconic regional food brands from out of state",
+        "Authentic culinary experiences"
+      ],
+      "interests": [
+        "Artisanal food",
+        "Baking and cooking",
+        "Local cafe culture",
+        "Gastronomy"
+      ],
+      "marketing_segments": [
+        {
+          "segment": "Local Daily Patrons",
+          "business_type": "Consumer",
+          "requirement": "Consistent high-quality morning pastries and fresh daily bread near home or work."
+        },
+        {
+          "segment": "Celebration Hosts",
+          "business_type": "Consumer",
+          "requirement": "Reliable pre-ordering and pickup for premium cakes and tarts."
+        },
+        {
+          "segment": "National Brand Fans",
+          "business_type": "E-commerce Consumer",
+          "requirement": "Seamless shipping options to enjoy Tartine items outside of California."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "tokens_in": 1706,
+    "tokens_out": 2717,
+    "latency_ms": 7946,
+    "llm_calls": 1,
+    "cached": false,
+    "pages_analysed": [
+      "https://tartinebakery.com/",
+      "https://tartinebakery.com/about"
+    ],
+    "content_chars": 4055
+  }
+}
