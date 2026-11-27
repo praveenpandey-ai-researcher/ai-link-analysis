@@ -240,22 +240,6 @@ API key. It records measured latency, tokens, cost and schema-validity rates in
 python -m scripts.benchmark_models
 ```
 
-## Deployment (Render)
-
-The repository includes a `Dockerfile` and a `render.yaml` blueprint.
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/praveenpandey-ai-researcher/ai-link-analysis)
-
-1. Push the repository to GitHub.
-2. In Render, choose **New → Blueprint** and select the repository. Render reads
-   `render.yaml`.
-3. Set `GEMINI_API_KEY` and/or `OPENAI_API_KEY` when prompted. They are marked
-   `sync: false`, so they never live in the repository.
-4. Deploy. The health check is `/health`, and the API is at
-   `https://<service>.onrender.com/link-analysis`, with docs at `/docs`.
-
-The container listens on `$PORT`, which Render sets. To run it locally:
-`docker build -t link-analysis . && docker run -p 4000:4000 --env-file .env link-analysis`.
 
 ## Screenshots
 
