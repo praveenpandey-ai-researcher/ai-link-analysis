@@ -243,6 +243,8 @@ python -m scripts.benchmark_models
 
 The repository includes a `Dockerfile` and a `render.yaml` blueprint.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/praveenpandey-ai-researcher/ai-link-analysis)
+
 1. Push the repository to GitHub.
 2. In Render, choose **New → Blueprint** and select the repository. Render reads
    `render.yaml`.
