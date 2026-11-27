@@ -13,8 +13,9 @@ in five sections:
 POST /link-analysis   {"url": "https://example.com"}
 ```
 
-- **Live demo:** _add the Render URL here_
-- **API docs:** `<live-url>/docs`
+- **Live demo:** https://ai-link-analysis-n0v8.onrender.com (free plan: the first request after it has been idle can take about 50 s)
+- **API docs:** https://ai-link-analysis-n0v8.onrender.com/docs
+- **Endpoint:** `POST https://ai-link-analysis-n0v8.onrender.com/link-analysis`
 - **LLM research:** [docs/LLM_RESEARCH.md](docs/LLM_RESEARCH.md)
 
 ## How it works
