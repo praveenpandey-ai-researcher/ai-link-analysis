@@ -243,7 +243,9 @@ python -m scripts.benchmark_models
 
 ## Screenshots
 
-See [docs/screenshots/](docs/screenshots/).
+![Swagger UI](docs/screenshots/swagger-ui.png)
+
+More screenshots and real request logs from the live deployment are in [docs/screenshots/](docs/screenshots/README.md) and [docs/logs/](docs/logs/).
 
 ## Project structure
 
