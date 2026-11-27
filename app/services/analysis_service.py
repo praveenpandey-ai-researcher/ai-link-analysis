@@ -1,4 +1,5 @@
 import logging
+from urllib.parse import urlsplit
 
 from app.config import Settings
 from app.schemas import AnalysisSections, LinkAnalysisResponse, ResponseMeta
@@ -6,7 +7,7 @@ from app.services.competitor_service import refine_competitors
 from app.services.llm_service import LLMService
 from app.services.website_extractor import WebsiteExtractor
 from app.utils.cache import TTLCache
-from app.utils.validators import normalise_url
+from app.utils.validators import DEFAULT_PORTS, normalise_url, resolve_public_addresses
 
 logger = logging.getLogger(__name__)
 
@@ -28,6 +29,11 @@ class LinkAnalysisService:
 
     async def analyse(self, raw_url: str) -> LinkAnalysisResponse:
         url = normalise_url(raw_url, allow_nonstandard_ports=self._settings.allow_nonstandard_ports)
+        # Cheap checks first, in a fixed order: a restricted address is always reported as
+        # such, and a missing LLM fails before the site is fetched.
+        parts = urlsplit(url)
+        await resolve_public_addresses(parts.hostname or "", parts.port or DEFAULT_PORTS[parts.scheme])
+        self._llm.ensure_available()
         response, reused = await self._cache.get_or_create(url, lambda: self._run(url))
         if reused:
             logger.info("served from cache", extra={"url": url})
@@ -35,8 +41,7 @@ class LinkAnalysisService:
         return response
 
     async def _run(self, url: str) -> LinkAnalysisResponse:
-        self._llm.ensure_available()  # fail before fetching anything if no LLM is set up
-        site = await self._extractor.extract(url)
+        site =await self._extractor.extract(url)
         content = site.to_prompt_text(self._settings.content_char_budget)
         result = await self._llm.analyse(site.url, content)
         analysis, usage = result.analysis, result.usage

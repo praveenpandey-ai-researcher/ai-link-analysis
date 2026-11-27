@@ -31,6 +31,7 @@ HOME_PAGE = """<html lang="en"><head><title>Acme Plumbing | Leeds plumbers</titl
 class Harness:
     client: httpx.AsyncClient
     provider: ScriptedProvider
+    service: LinkAnalysisService
 
 
 @pytest.fixture
@@ -48,7 +49,7 @@ async def harness() -> AsyncIterator[Harness]:
         app.dependency_overrides[get_analysis_service] = lambda: service
         transport = httpx.ASGITransport(app=app)
         async with httpx.AsyncClient(transport=transport, base_url="http://test") as client:
-            yield Harness(client=client, provider=provider)
+            yield Harness(client=client, provider=provider, service=service)
 
 
 def analysis_with_competitors() -> str:
@@ -188,6 +189,23 @@ async def test_site_errors(harness: Harness, mock: dict[str, Any], status: int, 
     response = await harness.client.post("/link-analysis", json={"url": SITE})
     assert response.status_code == status
     assert response.json()["error"]["code"] == code
+
+
+@respx.mock
+@pytest.mark.parametrize(
+    ("url", "status", "code"),
+    [("http://169.254.169.254/latest", 400, "blocked_address"), (SITE, 503, "llm_unavailable")],
+)
+async def test_without_llm_blocked_address_still_wins_and_site_is_not_fetched(
+    harness: Harness, url: str, status: int, code: str
+) -> None:
+    route = respx.get(SITE).respond(200, headers=HTML, text=HOME_PAGE)
+    harness.service._llm = LLMService(test_settings(), [])
+
+    response = await harness.client.post("/link-analysis", json={"url": url})
+
+    assert (response.status_code, response.json()["error"]["code"]) == (status, code)
+    assert route.call_count == 0
 
 
 @respx.mock

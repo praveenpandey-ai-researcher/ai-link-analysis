@@ -184,7 +184,7 @@ Every error uses the same shape, and every response carries an `X-Request-ID` he
 pytest -q
 ```
 
-The suite has 125 tests and needs no network access or API keys. DNS is faked, websites
+The suite has 127 tests and needs no network access or API keys. DNS is faked, websites
 are mocked with `respx` and the LLM is a scripted provider. It covers:
 
 - URL and SSRF validation, including redirects and DNS rebinding
